@@ -7,7 +7,7 @@
     "dependencies": {
         "express": "^5.2.1",
         "node-libcurl": "^5.1.2",
-        "papaparse": "^5.7.0"
+        "papaparse": "^5.7.1"
     },
     "description": "",
     "devDependencies": {
